@@ -1,12 +1,8 @@
-import TimelineAnimation from "./components/TimelineAnimation";
-import ImageCards from "./components/ImagesCards";
-import Hero from "./components/Hero";
+import Home from "./pages/Home";
 
 function App() {
   return (
-    <main>
-      <Hero />
-    </main>
+    <Home />
   );
 }
 
